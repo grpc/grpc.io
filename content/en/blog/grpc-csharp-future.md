@@ -7,7 +7,7 @@ author:
   link: https://github.com/jtattermusch
 ---
 
-**Update 2026-12-07: gRPC C# (`Grpc.Core`) is now deprecated. Support for the `v1.46.x` branch is being dropped, and no further bug fixes or security patches will be made.**
+**Update 2026-12-07: Official maintenance for `Grpc.Core` and support for the `v1.46.x` branch will be discontinued shortly. Once discontinued, no further bug fixes or security patches will be issued.**
 
 **Update 2023-10-02: The maintenance period for `Grpc.Core` has been extended again, until at least October 2024. See [announcement][updates2023] for up to date info on `Grpc.Core`.**
 
