@@ -36,7 +36,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.8",
     "hugo-extended": "0.99.1",
-    "netlify-cli": "^9.12.3",
+    "netlify-cli": "^27.31.0",
     "postcss": "^8.4.16",
     "postcss-cli": "^10.0.0"
   }
